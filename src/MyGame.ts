@@ -1,3 +1,4 @@
+//This is a test game that demonstrates the usage of the GameFramework and Game classes. It creates a simple game with rectangles and circles that move across the screen.
 import { Game, GameFramework } from "./index.js";
 import type { GameObject } from "./index.js";
 
